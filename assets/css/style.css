@@ -2462,3 +2462,39 @@ section,
     overflow-x: hidden;
   }
 }
+/* ABOUT PAGE MOBILE POLISH */
+
+@media (max-width: 600px) {
+  .clinic-story__content p {
+    font-size: 0.92rem;
+    line-height: 1.65;
+  }
+
+  .clinic-story__image img {
+    max-height: 280px;
+    object-fit: cover;
+  }
+
+  .mission-card,
+  .standard-item,
+  .preventive-card {
+    padding: 18px 16px;
+  }
+
+  .timeline-section,
+  .preventive-section {
+    display: none;
+  }
+
+  .standards-grid {
+    gap: 14px;
+  }
+
+  .standard-item {
+    gap: 12px;
+  }
+
+  .gallery-grid {
+    gap: 12px;
+  }
+}
