@@ -101,12 +101,15 @@ function initMobileNav() {
   const mobileMenu = qs("#mobile-menu");
   if (!hamburger || !mobileMenu) return;
 
-  function openMenu() {
-    mobileMenu.hidden = false;
-    hamburger.setAttribute("aria-expanded", "true");
-    hamburger.setAttribute("aria-label", "Close navigation menu");
-    document.body.style.overflow = "hidden";
-  }
+function openMenu() {
+  mobileMenu.hidden = false;
+  hamburger.setAttribute("aria-expanded", "true");
+  hamburger.setAttribute("aria-label", "Close navigation menu");
+  document.body.style.overflow = "hidden";
+
+  const firstLink = qs("a, button", mobileMenu);
+  if (firstLink) firstLink.focus();
+}
 
   function closeMenu() {
     mobileMenu.hidden = true;
@@ -157,6 +160,11 @@ function initMobileNav() {
   if (mobileCta) {
     mobileCta.addEventListener("click", closeMenu);
   }
+  window.addEventListener("resize", function () {
+  if (window.innerWidth > 900 && isOpen()) {
+    closeMenu();
+  }
+});
 }
 
 /* ============================================================
@@ -443,11 +451,12 @@ function initAppointmentForm() {
     }
 
     /* ---- Validate phone ---- */
-    const phoneClean = phone.replace(/\s+/g, "").replace(/-/g, "");
-    if (phoneClean.length < 10 || phoneClean.length > 15) {
-      showError("phone", "Please enter a valid phone number (10–15 digits).");
-      valid = false;
-    }
+   const phoneClean = phone.replace(/[^\d]/g, "");
+
+if (phoneClean.length < 10 || phoneClean.length > 15) {
+  showError("phone", "Please enter a valid phone number using 10–15 digits.");
+  valid = false;
+}
 
     /* ---- Validate email (optional but must be valid if entered) ---- */
     if (email.trim() !== "") {

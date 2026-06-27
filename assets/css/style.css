@@ -2091,3 +2091,374 @@ button {
   clip: rect(0,0,0,0) !important;
   white-space: nowrap !important;
 }
+/* ============================================================
+   MOBILE POLISH PATCH — Pearl Dental Care
+   Paste this at the VERY END of style.css
+   ============================================================ */
+
+@media (max-width: 900px) {
+  .mobile-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    max-height: calc(100svh - var(--nav-h));
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding: 14px 20px 22px;
+    box-shadow: 0 18px 30px rgba(0, 0, 0, 0.28);
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    min-height: auto;
+    align-items: flex-start;
+  }
+
+  .hero__content {
+    padding-block: 56px 42px;
+  }
+
+  .hero__heading {
+    font-size: clamp(2rem, 10vw, 2.55rem);
+    line-height: 1.08;
+    margin-bottom: 16px;
+  }
+
+  .hero__sub {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 24px;
+  }
+
+  .hero__actions {
+    margin-bottom: 28px;
+    gap: 10px;
+  }
+
+  .hero__trust {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .trust-card {
+    width: auto;
+    min-width: 0;
+    padding: 12px;
+    gap: 8px;
+  }
+
+  .trust-card:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .section {
+    padding-block: 42px;
+  }
+
+  .section__header {
+    margin-bottom: 28px;
+  }
+
+  .section__title {
+    font-size: 1.65rem;
+    margin-bottom: 10px;
+  }
+
+  .section__sub {
+    font-size: 0.92rem;
+    line-height: 1.6;
+  }
+
+  .inner-hero {
+    padding: 42px 0 36px;
+  }
+
+  .inner-hero__title {
+    font-size: 2rem;
+  }
+
+  .inner-hero__sub {
+    font-size: 0.92rem;
+    line-height: 1.55;
+  }
+}
+
+@media (max-width: 600px) {
+  :root {
+    --nav-h: 60px;
+  }
+
+  .container {
+    padding-inline: 16px;
+  }
+
+  .navbar__logo img {
+    width: 38px;
+    height: 38px;
+  }
+
+  .navbar__logo-text {
+    font-size: 0.88rem;
+  }
+
+  .navbar__hamburger {
+    width: 40px;
+    height: 40px;
+  }
+
+  .hero__image {
+    object-position: 62% center;
+  }
+
+  .hero__overlay {
+    background: linear-gradient(
+      90deg,
+      rgba(6, 24, 45, 0.94),
+      rgba(6, 24, 45, 0.78)
+    );
+  }
+
+  .hero__eyebrow {
+    font-size: 0.68rem;
+    padding: 5px 11px;
+    margin-bottom: 14px;
+  }
+
+  .btn,
+  .btn--lg {
+    width: 100%;
+    justify-content: center;
+    padding: 13px 20px;
+    white-space: normal;
+  }
+
+  .treatment-card,
+  .service-card,
+  .testimonial-card {
+    padding: 22px 18px;
+    border-radius: 14px;
+  }
+
+  .why-card,
+  .process-step,
+  .mission-card,
+  .contact-card,
+  .team-value-card {
+    padding: 20px 18px;
+  }
+
+  .treatments-grid,
+  .why-us__grid,
+  .dentists-grid,
+  .testimonials-grid,
+  .services-grid-full,
+  .mission-grid,
+  .contact-cards-grid {
+    gap: 16px;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .stat-card {
+    padding: 22px 10px;
+  }
+
+  .stat-card__number {
+    font-size: 2rem;
+  }
+
+  .stat-card__label {
+    font-size: 0.75rem;
+  }
+
+  .dentist-card__image-wrap {
+    aspect-ratio: 16 / 11;
+  }
+
+  .dentist-card__image-wrap img {
+    object-position: center 22%;
+  }
+
+  .dentist-card__body {
+    padding: 18px;
+  }
+
+  .trust-strip {
+    padding-block: 32px;
+  }
+
+  .trust-strip__grid {
+    gap: 18px;
+  }
+
+  .process-section,
+  .gallery-section {
+    display: none;
+  }
+
+  .cta-section {
+    padding-block: 52px;
+  }
+
+  .cta-section__sub {
+    font-size: 0.92rem;
+    margin-bottom: 24px;
+  }
+
+  .footer {
+    padding-top: 44px;
+  }
+
+  .footer__grid {
+    gap: 24px;
+    padding-bottom: 36px;
+  }
+
+  .footer__nav ul {
+    gap: 7px;
+  }
+
+  .footer__bottom {
+    padding-block: 18px;
+  }
+
+  .back-to-top {
+    width: 42px;
+    height: 42px;
+    right: 16px;
+    bottom: 18px;
+  }
+}
+
+@media (max-width: 340px) {
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero__trust {
+    grid-template-columns: 1fr;
+  }
+
+  .trust-card:last-child {
+    grid-column: auto;
+  }
+}
+/* ============================================================
+   EMERGENCY MOBILE WIDTH FIX
+   ============================================================ */
+
+html,
+body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  min-width: 0;
+}
+
+main,
+header,
+footer,
+section,
+.navbar,
+.inner-hero,
+.footer {
+  width: 100%;
+  max-width: 100%;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin-inline: auto;
+}
+
+@media (max-width: 768px) {
+  .container {
+    max-width: 100%;
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+
+  .inner-hero {
+    width: 100%;
+    padding: 46px 0 40px;
+  }
+
+  .inner-hero__content {
+    width: 100%;
+  }
+
+  .dentist-profile {
+    padding-block: 48px;
+  }
+
+  .dentist-profile__grid,
+  .dentist-profile:nth-child(even) .dentist-profile__grid {
+    width: 100%;
+    max-width: 100%;
+    grid-template-columns: 1fr !important;
+    gap: 24px;
+  }
+
+  .dentist-profile__image,
+  .dentist-profile__content {
+    width: 100%;
+    max-width: 100%;
+    order: unset !important;
+  }
+
+  .dentist-profile__image img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    max-height: 300px;
+    object-fit: cover;
+    object-position: center;
+  }
+
+  .availability-table {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+  }
+}
+/* DENTISTS PAGE MOBILE TABLE FIX */
+
+@media (max-width: 768px) {
+  .availability-table {
+    display: table;
+    table-layout: fixed;
+    width: 100%;
+    max-width: 100%;
+    font-size: 0.72rem;
+  }
+
+  .availability-table th,
+  .availability-table td {
+    padding: 8px 5px;
+    text-align: center;
+    word-break: break-word;
+  }
+
+  .availability-badge {
+    padding: 2px 6px;
+    font-size: 0.62rem;
+    white-space: normal;
+  }
+
+  .dentist-profile,
+  .dentist-profile .container,
+  .dentist-profile__grid,
+  .dentist-profile__content {
+    overflow-x: hidden;
+  }
+}
