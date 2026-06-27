@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pearl Dental Care – Modern Dentistry. Confident Smiles. | Karachi</title>
+  <meta name="description" content="Pearl Dental Care offers professional dental treatments in Karachi, including teeth cleaning, whitening, braces, root canal, and implants. Book an appointment today." />
+
+  <!-- Favicon -->
+  <link rel="icon" href="assets/images/favicon.jpeg" type="image/jpeg" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Pearl Dental Care – Modern Dentistry. Confident Smiles." />
+  <meta property="og:description" content="Professional dental treatments in Karachi. General dentistry, whitening, braces, implants and more. Book your appointment online." />
+  <meta property="og:image" content="assets/images/og-cover.jpeg" />
+  <meta property="og:type" content="website" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <!-- JSON-LD Schema (Demo Data) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dentist",
+    "name": "Pearl Dental Care",
+    "description": "Modern dental clinic offering a range of dental treatments in Karachi, Pakistan.",
+    "url": "https://www.example.com",
+    "telephone": "+92-300-1234567",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Sample Street, Block 5",
+      "addressLocality": "Karachi",
+      "addressRegion": "Sindh",
+      "addressCountry": "PK"
+    },
+    "openingHours": ["Mo-Sa 10:00-20:00"],
+    "priceRange": "$$",
+    "note": "All schema data is sample/demo content only."
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Skip to content -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ===================== TOP INFO BAR ===================== -->
+  <div class="top-bar" role="complementary" aria-label="Clinic info">
+    <div class="container top-bar__inner">
+      <span class="top-bar__item">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+        Karachi, Pakistan
+      </span>
+      <span class="top-bar__item">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        Mon–Sat: 10:00 AM – 8:00 PM
+      </span>
+      <span class="top-bar__item">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 11.61 19a19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 3.09 4.18 2 2 0 0 1 5.07 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L9.91 9.91a16 16 0 0 0 6 6l.41-.41a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 23 17.92z"/></svg>
+        <a href="tel:+923001234567">+92 300 123 4567</a>
+      </span>
+      <span class="top-bar__item top-bar__emergency">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+        Dental emergency? Call us first.
+      </span>
+    </div>
+  </div>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="navbar" id="navbar" role="banner">
+    <div class="container navbar__inner">
+      <!-- Logo -->
+      <a href="index.html" class="navbar__logo" aria-label="Pearl Dental Care – Home">
+        <img src="assets/images/logo.jpeg" alt="Pearl Dental Care logo" width="44" height="44" />
+        <span class="navbar__logo-text">Pearl Dental Care</span>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="navbar__nav" aria-label="Main navigation">
+        <ul class="navbar__links" role="list">
+          <li><a href="index.html" class="navbar__link" aria-current="page">Home</a></li>
+          <li><a href="about.html" class="navbar__link">About</a></li>
+          <li><a href="services.html" class="navbar__link">Treatments</a></li>
+          <li><a href="dentists.html" class="navbar__link">Dentists</a></li>
+          <li><a href="contact.html" class="navbar__link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a href="contact.html" class="btn btn--primary navbar__cta">Book Appointment</a>
+
+      <!-- Hamburger -->
+      <button
+        class="navbar__hamburger"
+        id="hamburger"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+      >
+        <span class="hamburger__bar"></span>
+        <span class="hamburger__bar"></span>
+        <span class="hamburger__bar"></span>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Mobile navigation" aria-modal="true" hidden>
+      <nav aria-label="Mobile main navigation">
+        <ul class="mobile-menu__links" role="list">
+          <li><a href="index.html" class="mobile-menu__link" aria-current="page">Home</a></li>
+          <li><a href="about.html" class="mobile-menu__link">About</a></li>
+          <li><a href="services.html" class="mobile-menu__link">Treatments</a></li>
+          <li><a href="dentists.html" class="mobile-menu__link">Dentists</a></li>
+          <li><a href="contact.html" class="mobile-menu__link">Contact</a></li>
+          <li><a href="contact.html" class="btn btn--primary mobile-menu__cta">Book Appointment</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===================== MAIN CONTENT ===================== -->
+  <main id="main-content">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" aria-label="Welcome to Pearl Dental Care">
+      <div class="hero__image-wrap">
+        <img
+          src="assets/images/hero-clinic.jpeg"
+          alt="Modern Pearl Dental Care clinic interior in Karachi"
+          class="hero__image"
+          width="1440"
+          height="800"
+          fetchpriority="high"
+        />
+        <div class="hero__overlay" aria-hidden="true"></div>
+      </div>
+
+      <div class="container hero__content">
+        <div class="hero__text">
+          <p class="hero__eyebrow">Welcome to Pearl Dental Care</p>
+          <h1 class="hero__heading">Modern Dentistry.<br />Confident Smiles.</h1>
+          <p class="hero__sub">
+            Professional dental care for every stage of life. From routine check-ups to advanced treatments — delivered with clarity, comfort, and respect.
+          </p>
+          <div class="hero__actions">
+            <a href="contact.html" class="btn btn--primary btn--lg">Book Appointment</a>
+            <a href="services.html" class="btn btn--outline-white btn--lg">Explore Treatments</a>
+          </div>
+        </div>
+
+        <!-- Trust cards -->
+        <div class="hero__trust">
+          <div class="trust-card">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            <div>
+              <strong>Safe &amp; Hygienic</strong>
+              <span>Sterilised instruments</span>
+            </div>
+          </div>
+          <div class="trust-card">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            <div>
+              <strong>Flexible Hours</strong>
+              <span>Mon – Sat, 10 AM – 8 PM</span>
+            </div>
+          </div>
+          <div class="trust-card">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            <div>
+              <strong>Patient-First</strong>
+              <span>Clear, respectful care</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TRUST STRIP ===================== -->
+    <section class="trust-strip" aria-label="Our approach">
+      <div class="container trust-strip__grid">
+        <div class="trust-strip__item reveal">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--blue-600)" stroke-width="2" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          <div>
+            <strong>Modern Equipment</strong>
+            <p>Up-to-date dental technology for accurate, comfortable treatment.</p>
+          </div>
+        </div>
+        <div class="trust-strip__item reveal">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--blue-600)" stroke-width="2" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          <div>
+            <strong>Patient-Focused Care</strong>
+            <p>Your comfort and wellbeing guide every step of your visit.</p>
+          </div>
+        </div>
+        <div class="trust-strip__item reveal">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--blue-600)" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+          <div>
+            <strong>Transparent Consultations</strong>
+            <p>Treatment options and estimated costs are explained clearly upfront.</p>
+          </div>
+        </div>
+        <div class="trust-strip__item reveal">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--blue-600)" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          <div>
+            <strong>Convenient Scheduling</strong>
+            <p>Request an appointment easily via our form or WhatsApp.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TREATMENTS PREVIEW ===================== -->
+    <section class="section treatments-preview" aria-labelledby="treatments-heading">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__label">What We Offer</span>
+          <h2 id="treatments-heading" class="section__title">Our Dental Treatments</h2>
+          <p class="section__sub">We offer a range of dental services designed for patients of all ages. Every treatment plan is tailored to your individual needs.</p>
+        </div>
+
+        <div class="treatments-grid">
+
+          <article class="treatment-card reveal">
+            <div class="treatment-card__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--blue-600)" stroke-width="1.8"><path d="M9 12l2 2 4-4"/><path d="M20 12c0 4.97-4.03 9-9 9S2 16.97 2 12 6.03 3 11 3c1.56 0 3.03.41 4.3 1.12"/><path d="M22 4L12 14.01l-3-3"/></svg>
+            </div>
+            <h3 class="treatment-card__title">General Dentistry</h3>
+            <p class="treatment-card__desc">Routine examinations, cavity detection, and preventive care to maintain your oral health.</p>
+            <a href="services.html" class="treatment-card__link">Learn more →</a>
+          </article>
+
+          <article class="treatment-card reveal">
+            <div class="treatment-card__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--blue-600)" stroke-width="1.8"><path d="M12 2a7 7 0 0 1 7 7c0 5-7 13-7 13S5 14 5 9a7 7 0 0 1 7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+            </div>
+            <h3 class="treatment-card__title">Teeth Cleaning</h3>
+            <p class="treatment-card__desc">Professional scaling and polishing to remove plaque and tartar for a fresher, healthier smile.</p>
+            <a href="services.html?service=Teeth%20Cleaning%20and%20Polishing" class="treatment-card__link">Learn more →</a>
+          </article>
+
+          <article class="treatment-card reveal">
+            <div class="treatment-card__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--blue-600)" stroke-width="1.8"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+            </div>
+            <h3 class="treatment-card__title">Teeth Whitening</h3>
+            <p class="treatment-card__desc">In-clinic whitening treatments to help brighten your smile under professional supervision.</p>
+            <a href="services.html?service=Teeth%20Whitening" class="treatment-card__link">Learn more →</a>
+          </article>
+
+          <article class="treatment-card reveal">
+            <div class="treatment-card__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--blue-600)" stroke-width="1.8"><path d="M12 3c-4.5 0-7 2.5-7 5.5C5 12 7 14 7 17h10c0-3 2-5 2-8.5C19 5.5 16.5 3 12 3z"/><line x1="7" y1="17" x2="17" y2="17"/><line x1="8" y1="20" x2="16" y2="20"/></svg>
+            </div>
+            <h3 class="treatment-card__title">Braces &amp; Orthodontics</h3>
+            <p class="treatment-card__desc">Orthodontic solutions to correct misaligned teeth and improve bite function for patients of all ages.</p>
+            <a href="services.html?service=Braces%20and%20Orthodontics" class="treatment-card__link">Learn more →</a>
+          </article>
+
+          <article class="treatment-card reveal">
+            <div class="treatment-card__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--blue-600)" stroke-width="1.8"><path d="M9 3H5a2 2 0 0 0-2 2v4m6-6h10a2 2 0 0 1 2 2v4M9 3v18m0 0h10a2 2 0 0 0 2-2v-4M9 21H5a2 2 0 0 1-2-2v-4m0 0h18"/></svg>
+            </div>
+            <h3 class="treatment-card__title">Root Canal Treatment</h3>
+            <p class="treatment-card__desc">Treatment to address infected or damaged tooth pulp, aiming to save the natural tooth where possible.</p>
+            <a href="services.html?service=Root%20Canal%20Treatment" class="treatment-card__link">Learn more →</a>
+          </article>
+
+          <article class="treatment-card reveal">
+            <div class="treatment-card__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--blue-600)" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M12 12v4"/><path d="M9 18h6"/><path d="M8 21h8"/></svg>
+            </div>
+            <h3 class="treatment-card__title">Dental Implants</h3>
+            <p class="treatment-card__desc">A long-term option to replace missing teeth with a stable, natural-looking result after assessment.</p>
+            <a href="services.html?service=Dental%20Implants" class="treatment-card__link">Learn more →</a>
+          </article>
+
+        </div>
+
+        <div class="section__cta reveal">
+          <a href="services.html" class="btn btn--primary">View All Treatments</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ABOUT PREVIEW ===================== -->
+    <section class="section about-preview" aria-labelledby="about-preview-heading">
+      <div class="container about-preview__grid">
+        <div class="about-preview__image reveal">
+          <img
+            src="assets/images/about-clinic.jpeg"
+            alt="Inside the Pearl Dental Care clinic, Karachi"
+            width="600"
+            height="480"
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+        <div class="about-preview__content reveal">
+          <span class="section__label">About the Clinic</span>
+          <h2 id="about-preview-heading" class="section__title">A Clinic Built on Trust and Clarity</h2>
+          <p>
+            Pearl Dental Care is a sample dental clinic website created to demonstrate a professional, modern approach to dental practice branding in Karachi. Our focus is on making patients feel informed, comfortable, and respected throughout every visit.
+          </p>
+          <ul class="about-preview__benefits" role="list">
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--success)" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Calm, well-maintained clinical environment
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--success)" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Clear treatment explanations before you proceed
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--success)" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Appointments available six days a week
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--success)" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Respectful, patient-centred approach
+            </li>
+          </ul>
+          <a href="about.html" class="btn btn--primary">Learn About Our Clinic</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== STATISTICS ===================== -->
+    <section class="section stats-section" aria-labelledby="stats-heading">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__label">At a Glance</span>
+          <h2 id="stats-heading" class="section__title">Pearl Dental Care in Numbers</h2>
+          <p class="section__sub" style="color:var(--blue-100);">The figures below are <strong>sample/demo statistics</strong> for illustration purposes only.</p>
+        </div>
+        <div class="stats-grid">
+          <div class="stat-card reveal" data-target="10" data-suffix="+">
+            <span class="stat-card__number" aria-label="Over 10 years combined experience"><span class="counter">0</span>+</span>
+            <span class="stat-card__label">Years Combined Experience</span>
+          </div>
+          <div class="stat-card reveal" data-target="8" data-suffix="">
+            <span class="stat-card__number" aria-label="8 dental treatments offered"><span class="counter">0</span></span>
+            <span class="stat-card__label">Dental Treatments Offered</span>
+          </div>
+          <div class="stat-card reveal" data-target="3" data-suffix="">
+            <span class="stat-card__number" aria-label="3 dental professionals"><span class="counter">0</span></span>
+            <span class="stat-card__label">Dental Professionals</span>
+          </div>
+          <div class="stat-card reveal" data-target="6" data-suffix="">
+            <span class="stat-card__number" aria-label="Open 6 days a week"><span class="counter">0</span></span>
+            <span class="stat-card__label">Days Open Per Week</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== WHY CHOOSE US ===================== -->
+    <section class="section why-us" aria-labelledby="why-us-heading">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__label">Why Pearl Dental Care</span>
+          <h2 id="why-us-heading" class="section__title">What to Expect from Your Visit</h2>
+        </div>
+        <div class="why-us__grid">
+
+          <div class="why-card reveal">
+            <div class="why-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--blue-600)" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3>Personalised Consultations</h3>
+            <p>We take time to understand your concerns before recommending any treatment.</p>
+          </div>
+
+          <div class="why-card reveal">
+            <div class="why-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--blue-600)" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3>Clean Clinical Environment</h3>
+            <p>Sterilisation and hygiene protocols are maintained throughout the clinic at all times.</p>
+          </div>
+
+          <div class="why-card reveal">
+            <div class="why-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--blue-600)" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+            </div>
+            <h3>Clear Treatment Explanations</h3>
+            <p>Every procedure is explained in plain terms so you can make an informed decision.</p>
+          </div>
+
+          <div class="why-card reveal">
+            <div class="why-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--blue-600)" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </div>
+            <h3>Modern Equipment</h3>
+            <p>Up-to-date dental technology supports more comfortable and accurate treatments.</p>
+          </div>
+
+          <div class="why-card reveal">
+            <div class="why-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--blue-600)" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            </div>
+            <h3>Flexible Scheduling</h3>
+            <p>We offer appointment slots six days a week to work around your schedule.</p>
+          </div>
+
+          <div class="why-card reveal">
+            <div class="why-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--blue-600)" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            </div>
+            <h3>Patient Privacy</h3>
+            <p>Your personal and health information is handled with full discretion and care.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TREATMENT PROCESS ===================== -->
+    <section class="section process-section" aria-labelledby="process-heading">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__label">How It Works</span>
+          <h2 id="process-heading" class="section__title">Your Treatment Journey</h2>
+          <p class="section__sub">Four straightforward steps from your first enquiry to ongoing care.</p>
+        </div>
+        <ol class="process-steps" role="list">
+          <li class="process-step reveal">
+            <div class="process-step__num" aria-hidden="true">1</div>
+            <div class="process-step__content">
+              <h3>Request an Appointment</h3>
+              <p>Fill out our simple online form or send us a WhatsApp message to choose a suitable time slot.</p>
+            </div>
+          </li>
+          <li class="process-step reveal">
+            <div class="process-step__num" aria-hidden="true">2</div>
+            <div class="process-step__content">
+              <h3>Initial Consultation</h3>
+              <p>Your dentist will listen to your concerns, carry out an examination, and answer your questions.</p>
+            </div>
+          </li>
+          <li class="process-step reveal">
+            <div class="process-step__num" aria-hidden="true">3</div>
+            <div class="process-step__content">
+              <h3>Treatment Planning</h3>
+              <p>A clear treatment plan is shared with you, including options and estimated costs, before anything begins.</p>
+            </div>
+          </li>
+          <li class="process-step reveal">
+            <div class="process-step__num" aria-hidden="true">4</div>
+            <div class="process-step__content">
+              <h3>Follow-up Guidance</h3>
+              <p>After treatment, you'll receive clear aftercare instructions and advice for maintaining your results.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================== DENTISTS PREVIEW ===================== -->
+    <section class="section dentists-preview" aria-labelledby="dentists-preview-heading">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__label">Our Team</span>
+          <h2 id="dentists-preview-heading" class="section__title">Meet Our Dental Team</h2>
+          <p class="section__sub">
+            The dentist profiles below use <strong>sample/demo names, qualifications, and photos</strong>. All content is placeholder information for demonstration purposes only.
+          </p>
+        </div>
+
+        <div class="dentists-grid">
+
+          <article class="dentist-card reveal">
+            <div class="dentist-card__image-wrap">
+              <img
+                src="assets/images/dentist-1.jpeg"
+                alt="Sample dentist profile photo – Demo only"
+                width="300"
+                height="340"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <div class="dentist-card__body">
+              <span class="dentist-card__demo-note">Demo Profile</span>
+              <h3 class="dentist-card__name">Dr. Ayesha Raza <span aria-hidden="true">·</span> <abbr title="Bachelor of Dental Surgery">BDS</abbr></h3>
+              <p class="dentist-card__role">General &amp; Cosmetic Dentistry</p>
+              <p class="dentist-card__bio">Sample practitioner profile. Areas of interest include preventive care, aesthetic treatments, and patient education. <em>(Demo content only.)</em></p>
+            </div>
+          </article>
+
+          <article class="dentist-card reveal">
+            <div class="dentist-card__image-wrap">
+              <img
+                src="assets/images/dentist-2.jpeg"
+                alt="Sample dentist profile photo – Demo only"
+                width="300"
+                height="340"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <div class="dentist-card__body">
+              <span class="dentist-card__demo-note">Demo Profile</span>
+              <h3 class="dentist-card__name">Dr. Omar Siddiqui <span aria-hidden="true">·</span> <abbr title="Bachelor of Dental Surgery">BDS</abbr>, <abbr title="Fellowship of College of Physicians and Surgeons">FCPS</abbr></h3>
+              <p class="dentist-card__role">Orthodontics &amp; Restorative</p>
+              <p class="dentist-card__bio">Sample practitioner profile. Areas of interest include orthodontic correction, restorative procedures, and root canal treatment. <em>(Demo content only.)</em></p>
+            </div>
+          </article>
+
+          <article class="dentist-card reveal">
+            <div class="dentist-card__image-wrap">
+              <img
+                src="assets/images/dentist-3.jpeg"
+                alt="Sample dentist profile photo – Demo only"
+                width="300"
+                height="340"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <div class="dentist-card__body">
+              <span class="dentist-card__demo-note">Demo Profile</span>
+              <h3 class="dentist-card__name">Dr. Sara Malik <span aria-hidden="true">·</span> <abbr title="Bachelor of Dental Surgery">BDS</abbr></h3>
+              <p class="dentist-card__role">Paediatric &amp; Preventive Dentistry</p>
+              <p class="dentist-card__bio">Sample practitioner profile. Areas of interest include children's dental health, preventive care, and patient-friendly treatment approaches. <em>(Demo content only.)</em></p>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="section__cta reveal">
+          <a href="dentists.html" class="btn btn--primary">View Full Profiles</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CLINIC GALLERY PREVIEW ===================== -->
+    <section class="section gallery-section" aria-labelledby="gallery-heading">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__label">Our Clinic</span>
+          <h2 id="gallery-heading" class="section__title">A Clean, Welcoming Environment</h2>
+        </div>
+        <div class="gallery-grid">
+          <figure class="gallery-item gallery-item--large reveal">
+            <img
+              src="assets/images/clinic-interior-1.jpeg"
+              alt="Pearl Dental Care clinic interior – treatment area"
+              width="800"
+              height="500"
+              loading="lazy"
+              decoding="async"
+            />
+          </figure>
+          <figure class="gallery-item reveal">
+            <img
+              src="assets/images/clinic-interior-2.jpeg"
+              alt="Pearl Dental Care clinic – waiting area"
+              width="400"
+              height="280"
+              loading="lazy"
+              decoding="async"
+            />
+          </figure>
+          <figure class="gallery-item reveal">
+            <img
+              src="assets/images/about-clinic.jpeg"
+              alt="Pearl Dental Care clinic – reception and lobby"
+              width="400"
+              height="280"
+              loading="lazy"
+              decoding="async"
+            />
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TESTIMONIALS ===================== -->
+    <section class="section testimonials-section" aria-labelledby="testimonials-heading">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__label">Patient Feedback</span>
+          <h2 id="testimonials-heading" class="section__title">What Patients Are Saying</h2>
+          <p class="section__sub demo-note-box">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+            The testimonials below are <strong>fictional placeholder content</strong> for demo purposes only. They do not represent real patient experiences.
+          </p>
+        </div>
+
+        <div class="testimonials-grid">
+
+          <blockquote class="testimonial-card reveal">
+            <p class="testimonial-card__text">"The team explained every step of my treatment clearly and made sure I was comfortable throughout. The clinic itself is clean and well-organised."</p>
+            <footer class="testimonial-card__footer">
+              <div class="testimonial-card__avatar" aria-hidden="true">F</div>
+              <div>
+                <cite class="testimonial-card__name">Fatima K.</cite>
+                <span class="testimonial-card__detail">Sample Patient – Teeth Cleaning</span>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card reveal">
+            <p class="testimonial-card__text">"I had been putting off my root canal for months, but the process was straightforward and the dentist kept me informed at every stage."</p>
+            <footer class="testimonial-card__footer">
+              <div class="testimonial-card__avatar" aria-hidden="true">A</div>
+              <div>
+                <cite class="testimonial-card__name">Ahmed S.</cite>
+                <span class="testimonial-card__detail">Sample Patient – Root Canal Treatment</span>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card reveal">
+            <p class="testimonial-card__text">"Booking was easy and the staff were friendly and professional. The consultation was detailed and no pressure was placed on me to decide immediately."</p>
+            <footer class="testimonial-card__footer">
+              <div class="testimonial-card__avatar" aria-hidden="true">M</div>
+              <div>
+                <cite class="testimonial-card__name">Maria T.</cite>
+                <span class="testimonial-card__detail">Sample Patient – Dental Consultation</span>
+              </div>
+            </footer>
+          </blockquote>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FAQ ===================== -->
+    <section class="section faq-section" aria-labelledby="faq-heading">
+      <div class="container faq-container">
+        <div class="section__header reveal">
+          <span class="section__label">Common Questions</span>
+          <h2 id="faq-heading" class="section__title">Frequently Asked Questions</h2>
+        </div>
+
+        <div class="faq-list reveal" role="list">
+
+          <div class="faq-item" role="listitem">
+            <button
+              class="faq-question"
+              aria-expanded="false"
+              aria-controls="faq-1"
+            >
+              How do I request an appointment?
+              <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer" id="faq-1" hidden>
+              <p>You can request an appointment through our <a href="contact.html">Contact page</a>, by calling us directly, or by sending a WhatsApp message. We will confirm your preferred date and time as soon as possible.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" role="listitem">
+            <button
+              class="faq-question"
+              aria-expanded="false"
+              aria-controls="faq-2"
+            >
+              Do you accept emergency dental cases?
+              <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer" id="faq-2" hidden>
+              <p>We do our best to accommodate urgent cases during clinic hours. If you are experiencing severe dental pain or a dental emergency, please call us directly so we can assess how best to help you as quickly as possible.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" role="listitem">
+            <button
+              class="faq-question"
+              aria-expanded="false"
+              aria-controls="faq-3"
+            >
+              How long does a dental consultation take?
+              <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer" id="faq-3" hidden>
+              <p>A standard initial consultation typically takes between 20 and 40 minutes, depending on your individual situation. This allows enough time to discuss your concerns and carry out a thorough examination.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" role="listitem">
+            <button
+              class="faq-question"
+              aria-expanded="false"
+              aria-controls="faq-4"
+            >
+              What should I bring to my appointment?
+              <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer" id="faq-4" hidden>
+              <p>Please bring a valid ID and any previous dental records or X-rays if you have them. If you are on any medications, it is helpful to bring a list. New patients are asked to arrive a few minutes early to fill in a brief registration form.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" role="listitem">
+            <button
+              class="faq-question"
+              aria-expanded="false"
+              aria-controls="faq-5"
+            >
+              Are treatment costs discussed beforehand?
+              <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer" id="faq-5" hidden>
+              <p>Yes. Following your examination, your dentist will outline a treatment plan and provide an estimated cost range before any procedure begins. We believe in transparent communication so you can make informed decisions without any pressure.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" role="listitem">
+            <button
+              class="faq-question"
+              aria-expanded="false"
+              aria-controls="faq-6"
+            >
+              Can children request appointments?
+              <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer" id="faq-6" hidden>
+              <p>Yes, we welcome patients of all ages including children. A parent or guardian should be present during the appointment for all patients under 18. We aim to create a calm and reassuring environment for younger patients.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FINAL CTA ===================== -->
+    <section class="section cta-section" aria-labelledby="cta-heading">
+      <div class="container cta-section__inner reveal">
+        <h2 id="cta-heading" class="cta-section__title">Ready to Take the First Step?</h2>
+        <p class="cta-section__sub">Request an appointment online or reach out on WhatsApp and our team will get back to you promptly.</p>
+        <div class="cta-section__actions">
+          <a href="contact.html" class="btn btn--white btn--lg">Book Appointment</a>
+          
+            href="https://wa.me/923001234567?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20an%20appointment%20at%20Pearl%20Dental%20Care."
+            class="btn btn--outline-white btn--lg"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Open WhatsApp to contact Pearl Dental Care"
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+            WhatsApp Enquiry
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer__grid">
+
+      <!-- Brand -->
+      <div class="footer__brand">
+        <a href="index.html" class="footer__logo-link" aria-label="Pearl Dental Care home">
+          <img src="assets/images/logo.jpeg" alt="Pearl Dental Care logo" width="40" height="40" loading="lazy" decoding="async" />
+          <span>Pearl Dental Care</span>
+        </a>
+        <p class="footer__desc">A premium demo website for a modern dental clinic in Karachi, Pakistan. All content is sample data only.</p>
+        <div class="footer__social" aria-label="Social media links (placeholders)">
+          <a href="#" aria-label="Facebook (placeholder)" rel="noopener noreferrer">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="#" aria-label="Instagram (placeholder)" rel="noopener noreferrer">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Navigation -->
+      <nav class="footer__nav" aria-label="Footer navigation">
+        <h3 class="footer__nav-title">Navigation</h3>
+        <ul role="list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Treatments</a></li>
+          <li><a href="dentists.html">Dentists</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="contact.html">Book Appointment</a></li>
+        </ul>
+      </nav>
+
+      <!-- Treatments -->
+      <nav class="footer__nav" aria-label="Main treatments">
+        <h3 class="footer__nav-title">Treatments</h3>
+        <ul role="list">
+          <li><a href="services.html?service=Dental%20Consultation">Dental Consultation</a></li>
+          <li><a href="services.html?service=Teeth%20Cleaning%20and%20Polishing">Teeth Cleaning</a></li>
+          <li><a href="services.html?service=Teeth%20Whitening">Teeth Whitening</a></li>
+          <li><a href="services.html?service=Braces%20and%20Orthodontics">Braces &amp; Orthodontics</a></li>
+          <li><a href="services.html?service=Root%20Canal%20Treatment">Root Canal</a></li>
+          <li><a href="services.html?service=Dental%20Implants">Dental Implants</a></li>
+        </ul>
+      </nav>
+
+      <!-- Contact & Hours -->
+      <div class="footer__contact">
+        <h3 class="footer__nav-title">Contact &amp; Hours</h3>
+        <ul role="list" class="footer__contact-list">
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+            Sample Street, Block 5, Karachi, Sindh, Pakistan
+          </li>
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 11.61 19a19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 3.09 4.18 2 2 0 0 1 5.07 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L9.91 9.91a16 16 0 0 0 6 6l.41-.41a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 23 17.92z"/></svg>
+            <a href="tel:+923001234567">+92 300 123 4567</a>
+          </li>
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+            <a href="https://wa.me/923001234567" target="_blank" rel="noopener noreferrer">WhatsApp Us</a>
+          </li>
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            Mon–Sat: 10:00 AM – 8:00 PM
+          </li>
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            Sunday: Closed
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Disclaimer & bottom bar -->
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p class="footer__disclaimer">
+          <strong>Medical Disclaimer:</strong> The information on this website is for general awareness only and does not constitute medical advice. Always consult a qualified dental professional for diagnosis and treatment. This is a demo website – all content is sample data.
+        </p>
+        <p class="footer__copy">
+          &copy; <span id="footer-year"></span> Pearl Dental Care. Demo website – not a real clinic listing.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top" hidden>
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <!-- Script -->
+  <script src="assets/js/script.js" defer></script>
+</body>
+</html>
